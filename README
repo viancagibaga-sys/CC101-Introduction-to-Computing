@@ -1,0 +1,49 @@
+
+# CC 101 Computing Portfolio
+ 
+This repository contains my laboratory outputs and documentation for CC 101 Introduction to Computing at *Sorsogon State University – Bulan Campus*.
+ 
+## About Me
+ 
+- **Name:** Vianca Irene B. Gibaga
+- **Program and Section:** BSCS 1-1
+- **Interests:** Programming and Learning new technology
+- **Goal:** My goal as a computer science student is to improve my coding skills and become a competent IT professional in the future.
+ 
+## Course Information
+ 
+| Item | Details |
+| --- | --- |
+| Course | CC 101 Introduction to Computing |
+| Instructor | John Mark D. Gabrentina |
+| Academic Year | 2026–2027 |
+ 
+## Portfolio Contents
+ 
+1. [Week 7 – Pseudocode and Flowcharts](week07-algorithms/)
+2. More activities will be added each week.
+ 
+## Sample Pseudocode: Decimal to Binary
+ 
+ START
+        INPUT decimal
+SET binary =
+SET num = decimal
+
+
+IF num == 0 THEN
+    SET remainder = num MOD 2
+ELSE
+    WHILE num > 0 DO
+         SET remainder = num MOD 2
+         SET binary = remainder + binary
+         SET num = num DIV 2
+    ENDWHILE
+ENDIF
+
+DISPLAY binary
+END
+ 
+## My Workspace
+ 
+![My laboratory computer](images/my-pc.jpg
